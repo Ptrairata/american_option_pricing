@@ -1,0 +1,9 @@
+# Core
+numpy
+pandas
+scipy
+matplotlib
+jupyter
+
+# Models & calibration
+scikit-learn
